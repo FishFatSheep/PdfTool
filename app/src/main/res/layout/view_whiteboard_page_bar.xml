@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 白板页条：常显在底部（面板打开时叠在面板下方） -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/pageBar"
+    android:layout_width="match_parent"
+    android:layout_height="44dp"
+    android:background="#EEF1F5"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="4dp"
+    android:paddingEnd="6dp">
+
+    <!-- 上一页 -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPrevPage"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="32dp"
+        android:layout_height="36dp"
+        android:contentDescription="上一页"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:insetLeft="0dp"
+        android:insetRight="0dp"
+        android:minWidth="0dp"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        android:text="◀"
+        android:textSize="12sp" />
+
+    <!-- 页码列表（代码里动态生成） -->
+    <HorizontalScrollView
+        android:id="@+id/pageScroll"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/pageList"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal" />
+
+    </HorizontalScrollView>
+
+    <!-- 下一页 -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNextPage"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="32dp"
+        android:layout_height="36dp"
+        android:contentDescription="下一页"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:insetLeft="0dp"
+        android:insetRight="0dp"
+        android:minWidth="0dp"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        android:text="▶"
+        android:textSize="12sp" />
+
+    <!-- 加页 -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAddPage"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:contentDescription="加页"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:insetLeft="0dp"
+        android:insetRight="0dp"
+        android:minWidth="0dp"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:text="＋页"
+        android:textSize="11sp" />
+
+    <!-- 页管理 -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPageMenu"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:contentDescription="页管理"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:insetLeft="0dp"
+        android:insetRight="0dp"
+        android:minWidth="0dp"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:text="⋯"
+        android:textSize="13sp" />
+
+    <!-- 页码指示 -->
+    <TextView
+        android:id="@+id/tvPageIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:gravity="center"
+        android:minWidth="34dp"
+        android:text="1/1"
+        android:textColor="@color/text_secondary"
+        android:textSize="11sp" />
+
+</LinearLayout>

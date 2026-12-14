@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF 工具箱</string>
+    <string name="title_settings">设置</string>
+
+    <!-- 首页 -->
+    <string name="feature_assemble">页面组装</string>
+    <string name="feature_assemble_desc">合并 / 删页 / 取页 / 提取重排</string>
+    <string name="feature_ink">涂鸦贴图</string>
+    <string name="feature_ink_desc">在 PDF 页面手写与贴图</string>
+    <string name="feature_image2pdf">图片转 PDF</string>
+    <string name="feature_image2pdf_desc">多张图片按顺序合成 PDF</string>
+    <string name="feature_whiteboard">白板</string>
+    <string name="feature_whiteboard_desc">新建空白 PDF，加文字与图片</string>
+    <string name="feature_watermark">水印</string>
+    <string name="feature_watermark_desc">加水印 / 去水印</string>
+    <string name="feature_decrypt">解密</string>
+    <string name="feature_decrypt_desc">移除 PDF 密码保护</string>
+    <string name="feature_encrypt">加密</string>
+    <string name="feature_encrypt_desc">给 PDF 设置密码与操作限制</string>
+    <string name="feature_batch">批量处理</string>
+    <string name="feature_batch_desc">同一操作应用到多个文件</string>
+    <string name="title_reader">PDF 阅读</string>
+    <string name="feature_reader">PDF 阅读</string>
+    <string name="feature_reader_desc">打开 PDF 逐页预览，支持缩放与跳页</string>
+    <string name="coming_soon">该功能尚未实现（计划中）</string>
+
+    <!-- 设置 -->
+    <string name="settings_memory_mode">处理模式</string>
+    <string name="settings_memory_auto">自动（推荐）</string>
+    <string name="settings_memory_auto_desc">根据文件大小自动选择，通常最平衡</string>
+    <string name="settings_memory_speed">速度优先</string>
+    <string name="settings_memory_speed_desc">全内存处理，快 1.5–3 倍，但大文件可能崩溃</string>
+    <string name="settings_memory_low">内存优先</string>
+    <string name="settings_memory_low_desc">尽可能用磁盘，最稳定，但慢 2–4 倍</string>
+    <string name="settings_scratch_limit">临时文件上限</string>
+    <string name="settings_clear_cache">清理缓存</string>
+    <string name="settings_clear_cache_desc">删除磁盘溢出的临时文件与检查点</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_about_text">PDF 工具箱 v%1$s\n完全离线，不声明网络权限。</string>
+
+    <!-- 通用 -->
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="close">关闭</string>
+    <string name="retry">重试</string>
+    <string name="done">完成</string>
+    <string name="loading">加载中…</string>
+    <string name="error_generic">出错了：%1$s</string>
+</resources>

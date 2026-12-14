@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!--
+      adaptive-icon 必须放在 mipmap-anydpi-v26 下（AAPT2 强制要求），
+      即使 minSdk=29 也不能合并到 mipmap-anydpi。
+    -->
+    <issue id="ObsoleteSdkInt">
+        <ignore path="src/main/res/mipmap-anydpi-v26" />
+    </issue>
+</lint>
