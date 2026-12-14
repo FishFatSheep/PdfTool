@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      刻意不声明 android.permission.INTERNET：
+      系统层面禁止联网，作为「完全本地处理」的硬性自证。
+    -->
+
+    <application
+        android:name=".PdfToolApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:hardwareAccelerated="true"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PdfTool">
+
+        <activity
+            android:name=".ui.home.MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.settings.SettingsActivity"
+            android:exported="false"
+            android:label="@string/title_settings"
+            android:theme="@style/Theme.PdfTool.ActionBar"
+            android:parentActivityName=".ui.home.MainActivity" />
+
+        <activity
+            android:name=".ui.assemble.AssembleActivity"
+            android:exported="false"
+            android:label="@string/feature_assemble"
+            android:theme="@style/Theme.PdfTool.ActionBar"
+            android:parentActivityName=".ui.home.MainActivity" />
+
+        <activity
+            android:name=".ui.image2pdf.Image2PdfActivity"
+            android:exported="false"
+            android:label="@string/feature_image2pdf"
+            android:theme="@style/Theme.PdfTool.ActionBar"
+            android:parentActivityName=".ui.home.MainActivity" />
+
+        <activity
+            android:name=".ui.batch.BatchActivity"
+            android:exported="false"
+            android:label="批量处理" />
+
+        <activity
+            android:name=".ui.watermark.WatermarkStartActivity"
+            android:exported="false"
+            android:label="水印" />
+
+        <activity
+            android:name=".ui.watermark.WatermarkRemoveActivity"
+            android:exported="false"
+            android:label="去水印" />
+
+        <activity
+            android:name=".ui.watermark.WatermarkActivity"
+            android:exported="false"
+            android:label="水印" />
+
+        <activity
+            android:name=".ui.whiteboard.WhiteboardStartActivity"
+            android:exported="false"
+            android:label="白板" />
+
+        <activity
+            android:name=".ui.whiteboard.WhiteboardActivity"
+            android:exported="false"
+            android:label="@string/feature_whiteboard"
+            android:theme="@style/Theme.PdfTool.ActionBar"
+            android:windowSoftInputMode="adjustResize"
+            android:parentActivityName=".ui.home.MainActivity" />
+        <activity
+            android:name=".ui.security.DecryptActivity"
+            android:exported="false"
+            android:label="@string/feature_decrypt"
+            android:theme="@style/Theme.PdfTool.ActionBar"
+            android:parentActivityName=".ui.home.MainActivity" />
+
+        <activity
+            android:name=".ui.security.EncryptActivity"
+            android:exported="false"
+            android:label="@string/feature_encrypt"
+            android:theme="@style/Theme.PdfTool.ActionBar"
+            android:parentActivityName=".ui.home.MainActivity" />
+        <activity
+            android:name=".ui.ink.InkActivity"
+            android:exported="false"
+            android:label="@string/feature_ink"
+            android:theme="@style/Theme.PdfTool.ActionBar"
+            android:parentActivityName=".ui.home.MainActivity" />
+
+        <!-- 阅读器：exported=true 才能被外部 App（文件管理器）用 ACTION_VIEW 打开 -->
+        <activity
+            android:name=".ui.reader.PdfReaderActivity"
+            android:exported="true"
+            android:label="@string/title_reader"
+            android:theme="@style/Theme.PdfTool.ActionBar"
+            android:launchMode="singleTop"
+            android:parentActivityName=".ui.home.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/pdf" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>
